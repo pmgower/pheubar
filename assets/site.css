@@ -1,18 +1,18 @@
-/* Pheubar addons: one stylesheet for every page. Colours from the Pheubar stream branding, with Lunamark orange. */
+/* Pheubar: one stylesheet for every page. Colours: Pheubar Dusk (see pheubar-theme/palette.md). */
 :root{
   color-scheme:light dark;
   /* Palette: change these to re-colour the whole site. */
-  --brand:#181828;--accent:#F5814A;--second:#AA96DA;--on-accent:#1b1208;
-  --paper:#F7F6FA;--paper2:#EDEBF3;--edge:#DCD8E6;--link:#C2541F;
-  --night:#12121E;--night2:#1E1E30;--night-edge:#33334A;--link-d:#FF9F70;
+  --brand:#121217;--accent:#AA96DA;--accent-hover:#BBA8EE;--second:#BBA8EE;--on-accent:#17121F;--gold:#E3BE6A;
+  --paper:#F6F5FA;--paper2:#EDEBF3;--edge:#DEDBE8;--link:#6B55AD;--link-hover:#4F3D8C;
+  --night:#121217;--night2:#1A1A21;--raised:#22222C;--night-edge:#30303C;--link-d:#BBA8EE;
   --bg:light-dark(var(--paper),var(--night));
   --panel:light-dark(#ffffff,var(--night2));
-  --ink:light-dark(#2C3E50,#f1ece2);
-  --muted:light-dark(#566a7c,#b9c3cc);
+  --ink:light-dark(#1B1824,#ECEAF2);
+  --muted:light-dark(#5E5A70,#A3A1B3);
   --line:light-dark(var(--edge),var(--night-edge));
-  --band:light-dark(var(--brand),color-mix(in srgb,var(--night) 70%,#000));
-  --head:light-dark(var(--brand),var(--paper));
-  --alt:light-dark(var(--paper2),color-mix(in srgb,var(--night2) 70%,var(--night)));
+  --band:var(--brand);
+  --head:light-dark(#1B1824,#ECEAF2);
+  --alt:light-dark(var(--paper2),#16161C);
   --coral-ink:light-dark(var(--link),var(--link-d));
 }
 
@@ -55,7 +55,7 @@ section{padding:64px 0}
 .hero h1{color:var(--paper)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
 .hero .shot{border-radius:12px;box-shadow:0 24px 60px #0008;border:1px solid #ffffff22}
-.hero .meta{color:#c9d4dc;font-size:15px;margin-top:18px}
+.hero .meta{color:#A3A1B3;font-size:15px;margin-top:18px}
 .hero .logo{width:96px;height:96px;border-radius:18px;margin-bottom:18px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
@@ -69,7 +69,7 @@ section{padding:64px 0}
 /* Addon cards on the hub */
 .addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.card .pic{aspect-ratio:16/9;object-fit:cover;object-position:top left;width:100%;background:#0a1824}
+.card .pic{aspect-ratio:16/9;object-fit:cover;object-position:top left;width:100%;background:#121217}
 .card .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card .name{display:flex;align-items:center;gap:12px}
 .card .name img{width:52px;height:52px;border-radius:12px}
@@ -89,7 +89,7 @@ section{padding:64px 0}
 /* Gallery: native scroller with snap */
 .gallery{display:flex;align-items:flex-start;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:24px}
 .gallery figure{flex:0 0 min(88%,880px);margin:0;scroll-snap-align:start}
-.gallery img{border-radius:12px;border:1px solid var(--line);background:#0a1824;width:100%;max-height:560px;object-fit:contain}
+.gallery img{border-radius:12px;border:1px solid var(--line);background:#121217;width:100%;max-height:560px;object-fit:contain}
 .gallery figcaption{margin-top:10px;color:var(--muted);font-size:15px}
 .gal-nav{display:flex;gap:10px;margin-top:8px}
 .gal-nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
@@ -108,7 +108,7 @@ td:first-child{white-space:nowrap}
 /* Changelog */
 .log{display:grid;gap:18px;margin-top:24px}
 .log article{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--second);border-radius:12px;padding:18px 22px}
-.log article:first-child{border-left-color:var(--accent)}
+.log article:first-child{border-left-color:var(--gold)}
 .log h3{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
 .log h3 span{font:600 14px "Open Sans",sans-serif;color:var(--muted)}
 .log ul{margin:0;padding-left:20px}
@@ -124,7 +124,7 @@ td:first-child{white-space:nowrap}
 .note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:24px}
 
 /* Footer */
-footer{background:var(--band);color:#c9d4dc;padding:40px 0;font-size:15px}
+footer{background:var(--band);color:#A3A1B3;padding:40px 0;font-size:15px}
 footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--paper)}
 footer nav{display:flex;gap:18px;flex-wrap:wrap}
@@ -137,3 +137,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 .hero.home .wrap{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
 @media(max-width:860px){.hero.home .wrap{grid-template-columns:minmax(0,1fr)}}
 section > .wrap > .lede{margin-top:-6px;margin-bottom:24px}
+.btn.primary:hover,.top nav a.kofi:hover{background:var(--accent-hover)}
+a:hover{color:light-dark(var(--link-hover),#fff)}
+.hero,.top,footer{border-color:var(--night-edge)}
+.hero{border-bottom:1px solid var(--night-edge)}
+.top{border-bottom:1px solid var(--night-edge)}
