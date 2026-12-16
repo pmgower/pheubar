@@ -12,6 +12,6 @@ Plain HTML and CSS, no build step. GitHub Pages publishes `main` as it is.
 
 ## At each addon release
 
-1. On the addon's page, update "Version X, released ..." in the hero and add the new version at the top
-   of "What's new" (keep the last three).
-2. In `index.html`, update the version on that addon's card.
+Nothing to edit. Versions and "What's new" are read in the browser from each addon's GitHub Releases
+(the `v*` tag that publishes to CurseForge also makes the release). "What's new" shows the bullets under
+the release notes' own `## X.Y.Z` heading, for the last three releases that have one.
