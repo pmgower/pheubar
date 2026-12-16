@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BagQuests: Forever | Pheubar addons</title>
+<meta name="claude:search" content="A page about BagQuests: Forever, a World of Warcraft Forever addon that tracks the quest chains that reward bags, with a next-step tracker, map pins and an alts table. Includes screenshots, install steps, commands and recent changes.">
+<meta name="description" content="BagQuests: Forever, a WoW Forever addon that tracks the quest chains that reward bags, with a next step tracker, map pins and an alts table.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Michroma&family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/hands-icon.png" alt=""><span>PHEUBAR</span></a>
+<nav aria-label="Site"><a href="index.html">Home</a><a href="emberkeep.html">Emberkeep</a><a href="bagquests.html" aria-current="page">BagQuests</a><a href="quivermark.html">Quivermark</a><a class="kofi" href="https://ko-fi.com/pheubar">Buy me a coffee</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><img class="logo" src="assets/img/bagquests-logo.png" alt="BagQuests: Forever logo"><h1>BagQuests: never miss a free bag again</h1>
+<p class="lede">WoW Forever hides extra bag slots behind quest chains that are easy to miss, some starting from an object on the ground with no quest giver at all. BagQuests shows where to go next, step by step, on screen and on your map.</p>
+<div class="btns"><a class="btn primary" href="https://www.curseforge.com/wow/addons/bagquests-forever">Download on CurseForge</a><a class="btn ghost" href="#features">See what it does</a></div>
+<p class="meta">Version 0.3.0, released 1 December 2026. For WoW Forever.</p></div>
+<img class="shot" src="assets/img/bq-map.webp" alt="World map with the next BagQuests step pinned and a later step dimmed">
+</div></section>
+<nav class="toc" aria-label="On this page"><div class="wrap"><a href="#features">What it does</a><a href="#screenshots">Screenshots</a><a href="#install">Install</a><a href="#commands">Commands</a><a href="#changes">What’s new</a><a href="#help">Help</a></div></nav>
+<section id="features"><div class="wrap"><h2>What it does</h2><div class="features"><div class="feature"><h3>13 bag questlines</h3><p>From 10 to 18 slots, including the Cozy Sleeping Bag, the Explorer’s Knapsack, the Hyjal Postal Satchel and the Darkmoon Storage Box.</p></div><div class="feature"><h3>Next step tracker</h3><p>A movable window with the next step of every chain your character can do, how many slots it gives and progress dots.</p></div><div class="feature"><h3>Map pins and waypoints</h3><p>Pins on the world map and minimap. Click a step for a waypoint, with TomTom if you have it.</p></div><div class="feature"><h3>Level hints</h3><p>Each step shows the level to start and the suggested level, coloured the way the game colours quests for you.</p></div><div class="feature"><h3>Picks up where you are</h3><p>It reads your quest history, so progress made before you installed it counts.</p></div><div class="feature"><h3>Every alt’s progress</h3><p>An optional alts table shows each character’s bag chains side by side.</p></div></div></div></section>
+<section id="screenshots" class="alt"><div class="wrap"><h2>Screenshots</h2><div class="gallery" id="bagquests-gal" aria-label="Screenshots"><figure><img src="assets/img/bq-tracker.webp" alt="The tracker: the next step of each bag questline" loading="lazy"><figcaption>The tracker: the next step of each bag questline</figcaption></figure><figure><img src="assets/img/bq-tooltip.webp" alt="Hover a step for directions and a waypoint" loading="lazy"><figcaption>Hover a step for directions and a waypoint</figcaption></figure><figure><img src="assets/img/bq-map.webp" alt="World map pins, with later steps dimmed" loading="lazy"><figcaption>World map pins, with later steps dimmed</figcaption></figure><figure><img src="assets/img/bq-alts.webp" alt="Alts table: every character’s progress" loading="lazy"><figcaption>Alts table: every character’s progress</figcaption></figure></div>
+<div class="gal-nav" data-for="bagquests-gal"><button type="button" data-dir="-1" aria-label="Previous screenshot">&larr;</button><button type="button" data-dir="1" aria-label="Next screenshot">&rarr;</button></div></div></section>
+<section id="install"><div class="wrap"><h2>Install</h2><ol class="steps">
+<li><h3>With the CurseForge app</h3>Pick World of Warcraft, switch to <b>Forever</b>, search for the addon and press Install.</li>
+<li><h3>Or by hand</h3>Download the zip from <a href="https://www.curseforge.com/wow/addons/bagquests-forever">CurseForge</a> and unzip it into <code>World of Warcraft\_forever_\Interface\AddOns</code>. You should see <code>BagQuests</code> and <code>BagQuests_Alts</code> there.</li>
+<li><h3>Start the game</h3>Restart WoW Forever (a <code>/reload</code> is enough for updates). Make sure the addon is ticked in the AddOns list on the character screen.</li>
+</ol></div></section>
+<section id="commands" class="alt"><div class="wrap"><h2>Commands</h2><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/bq</code></td><td>Show or hide the tracker</td></tr><tr><td><code>/bq way</code></td><td>Waypoint to your next step</td></tr><tr><td><code>/bq status</code></td><td>Every bag questline for this character</td></tr><tr><td><code>/bq track</code></td><td>Turn questlines on or off</td></tr><tr><td><code>/bq alts</code></td><td>Table of all your characters</td></tr><tr><td><code>/bq feedback</code></td><td>Report a bug with the details filled in</td></tr></tbody></table></div></section>
+<section id="changes"><div class="wrap"><h2>What’s new</h2><div class="log"><article><h3>0.3.0 <span>1 December 2026</span></h3><ul><li>4 more bag questlines (13 in all): Red Bag, Demon Hide Sack, Supply Bag and Darkmoon Storage Box</li><li>Elite steps say “bring a group”</li></ul></article><article><h3>0.2.1 <span>22 November 2026</span></h3><ul><li>Better directions for the Cozy Sleeping Bag, from players who’ve finished it</li></ul></article><article><h3>0.2.0 <span>18 November 2026</span></h3><ul><li>7 more bag questlines, plus the Alliance route for the Cozy Sleeping Bag</li><li>New tracker window, map pins and an alts table</li></ul></article></div><p><a href="https://github.com/pmgower/bagquests-forever/blob/main/CHANGELOG.md">Every version</a></p></div></section>
+<section id="help" class="alt"><div class="wrap"><h2>Found a bug or have an idea?</h2>
+<p class="lede">Type <code>/bq feedback</code> in game for a bug report with the details already filled in, or leave a comment on <a href="https://www.curseforge.com/wow/addons/bagquests-forever">CurseForge</a>. The code is open on <a href="https://github.com/pmgower/bagquests-forever">GitHub</a> if you want to look under the hood.</p></div></section>
+</main>
+<section class="support"><div class="wrap">
+<div><h2>Enjoying BagQuests: Forever?</h2>
+<p class="lede">They're free and they'll stay free. If one saved you an evening, you can buy me a coffee. It's never expected, and it keeps the next feature coming.</p></div>
+<div><a class="btn" href="https://ko-fi.com/pheubar">Buy me a coffee on Ko-fi</a></div>
+</div></section>
+<footer><div class="wrap">
+<div>Pheubar addons for WoW Forever. Free, open source and made by a player, for players. Game together, grow together.<br>World of Warcraft is a trademark of Blizzard Entertainment. These addons aren't made or endorsed by Blizzard.</div>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="emberkeep.html">Emberkeep</a><a href="bagquests.html">BagQuests</a><a href="quivermark.html">Quivermark</a><a href="https://ko-fi.com/pheubar">Ko-fi</a></nav>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

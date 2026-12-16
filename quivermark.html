@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quivermark: Forever | Pheubar addons</title>
+<meta name="claude:search" content="A page about Quivermark: Forever, a World of Warcraft Forever hunter addon that finds the nearest vendor selling your arrows or shots and sets a waypoint. Includes screenshots, install steps, commands and recent changes.">
+<meta name="description" content="Quivermark: Forever, a WoW Forever hunter addon that finds the nearest vendor selling your arrows or shots and sets a waypoint to it.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Michroma&family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/hands-icon.png" alt=""><span>PHEUBAR</span></a>
+<nav aria-label="Site"><a href="index.html">Home</a><a href="emberkeep.html">Emberkeep</a><a href="bagquests.html">BagQuests</a><a href="quivermark.html" aria-current="page">Quivermark</a><a class="kofi" href="https://ko-fi.com/pheubar">Buy me a coffee</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><img class="logo" src="assets/img/quivermark-logo.png" alt="Quivermark: Forever logo"><h1>Quivermark: never run dry on arrows again</h1>
+<p class="lede">For hunters. Quivermark knows which vendors sell arrows and shots, where they stand and which will trade with you. Open it and the closest one is at the top. Click it and you have a waypoint.</p>
+<div class="btns"><a class="btn primary" href="https://www.curseforge.com/projects/1852618">Download on CurseForge</a><a class="btn ghost" href="#features">See what it does</a></div>
+<p class="meta">Version 0.1.1, released 12 December 2026. For WoW Forever.</p></div>
+<img class="shot" src="assets/img/qm-nearest.webp" alt="Quivermark Nearest tab with ammo vendors sorted by distance">
+</div></section>
+<nav class="toc" aria-label="On this page"><div class="wrap"><a href="#features">What it does</a><a href="#screenshots">Screenshots</a><a href="#install">Install</a><a href="#commands">Commands</a><a href="#changes">What’s new</a><a href="#help">Help</a></div></nav>
+<section id="features"><div class="wrap"><h2>What it does</h2><div class="features"><div class="feature"><h3>Nearest vendor</h3><p>Opens on the best ammo for your level and your bow, crossbow or gun, with friendly vendors sorted by distance.</p></div><div class="feature"><h3>Find any ammo</h3><p>Every arrow and shot vendors sell, the level it needs and the nearest place to buy it.</p></div><div class="feature"><h3>One-click waypoints</h3><p>A TomTom arrow if you use TomTom, otherwise the game’s own map pin.</p></div><div class="feature"><h3>Learns as you play</h3><p>Open any merchant and Quivermark notes what ammo they really sell, so wrong old listings drop out.</p></div></div><div class="note"><b>Needs Questie.</b> Quivermark reads vendor locations from QuestieDB, which comes with Questie. TomTom is optional.</div></div></section>
+<section id="screenshots" class="alt"><div class="wrap"><h2>Screenshots</h2><div class="gallery" id="quivermark-gal" aria-label="Screenshots"><figure><img src="assets/img/qm-nearest.webp" alt="Nearest: the closest vendors with ammo for you" loading="lazy"><figcaption>Nearest: the closest vendors with ammo for you</figcaption></figure><figure><img src="assets/img/qm-vendors.webp" alt="All vendors: everyone who sells your ammo, by zone" loading="lazy"><figcaption>All vendors: everyone who sells your ammo, by zone</figcaption></figure></div>
+<div class="gal-nav" data-for="quivermark-gal"><button type="button" data-dir="-1" aria-label="Previous screenshot">&larr;</button><button type="button" data-dir="1" aria-label="Next screenshot">&rarr;</button></div></div></section>
+<section id="install"><div class="wrap"><h2>Install</h2><ol class="steps">
+<li><h3>With the CurseForge app</h3>Pick World of Warcraft, switch to <b>Forever</b>, search for the addon and press Install.</li>
+<li><h3>Or by hand</h3>Download the zip from <a href="https://www.curseforge.com/projects/1852618">CurseForge</a> and unzip it into <code>World of Warcraft\_forever_\Interface\AddOns</code>. You should see <code>Quivermark</code> there.</li>
+<li><h3>Start the game</h3>Restart WoW Forever (a <code>/reload</code> is enough for updates). Make sure the addon is ticked in the AddOns list on the character screen.</li>
+</ol></div></section>
+<section id="commands" class="alt"><div class="wrap"><h2>Commands</h2><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/qm</code></td><td>Show or hide the window</td></tr><tr><td><code>/qm &lt;text&gt;</code></td><td>Open the window with a search</td></tr></tbody></table></div></section>
+<section id="changes"><div class="wrap"><h2>What’s new</h2><div class="log"><article><h3>0.1.1 <span>12 December 2026</span></h3><ul><li>Learns from the game: vendors seen selling ammo get a check mark, and vendors seen selling none drop off your list</li><li>Fixed being sent to a vendor in Ashenvale who sells no ammo</li></ul></article><article><h3>0.1.0 <span>5 December 2026</span></h3><ul><li>First release: nearest ammo vendor and a waypoint in one click</li></ul></article></div><p><a href="https://github.com/pmgower/quivermark-forever/blob/main/CHANGELOG.md">Every version</a></p></div></section>
+<section id="help" class="alt"><div class="wrap"><h2>Found a bug or have an idea?</h2>
+<p class="lede">Leave a comment on <a href="https://www.curseforge.com/projects/1852618">CurseForge</a>. The code is open on <a href="https://github.com/pmgower/quivermark-forever">GitHub</a> if you want to look under the hood.</p></div></section>
+</main>
+<section class="support"><div class="wrap">
+<div><h2>Enjoying Quivermark: Forever?</h2>
+<p class="lede">They're free and they'll stay free. If one saved you an evening, you can buy me a coffee. It's never expected, and it keeps the next feature coming.</p></div>
+<div><a class="btn" href="https://ko-fi.com/pheubar">Buy me a coffee on Ko-fi</a></div>
+</div></section>
+<footer><div class="wrap">
+<div>Pheubar addons for WoW Forever. Free, open source and made by a player, for players. Game together, grow together.<br>World of Warcraft is a trademark of Blizzard Entertainment. These addons aren't made or endorsed by Blizzard.</div>
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="emberkeep.html">Emberkeep</a><a href="bagquests.html">BagQuests</a><a href="quivermark.html">Quivermark</a><a href="https://ko-fi.com/pheubar">Ko-fi</a></nav>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
