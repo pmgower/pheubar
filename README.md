@@ -1,10 +1,11 @@
-# Pheubar addons
+# Pheubar
 
-The home page for Pheubar's free WoW Forever addons: Emberkeep, BagQuests and Quivermark.
+Pheubar's website (pheubar.com): a short intro with YouTube, Twitch and Ko-fi links, and the free WoW
+Forever addons: Emberkeep, BagQuests and Quivermark.
 
 Plain HTML and CSS, no build step. GitHub Pages publishes `main` as it is.
 
-- `index.html`: the hub, with a card per addon
+- `index.html`: the home page, with an Addons section holding a card per addon
 - `emberkeep.html`, `bagquests.html`, `quivermark.html`: one page per addon
 - `assets/site.css`, `assets/site.js`: shared style and the screenshot gallery buttons
 - `assets/img/`: logos and screenshots (WebP, max 1400 px wide)
