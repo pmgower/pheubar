@@ -132,3 +132,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 @media(max-width:600px){section{padding:44px 0}table{font-size:14px}td:first-child{white-space:normal}}
 @media(prefers-reduced-motion:no-preference){.gallery{scroll-behavior:smooth}}
 @media(max-width:700px){.top{position:static}.top nav{margin-inline-start:0}}
+.hero .kicker{font:400 13px Michroma,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--second);margin:0 0 10px}
+.hero .banner{width:100%;border-radius:14px;border:1px solid #ffffff22;box-shadow:0 24px 60px #0008}
+.hero.home .wrap{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
+@media(max-width:860px){.hero.home .wrap{grid-template-columns:minmax(0,1fr)}}
+section > .wrap > .lede{margin-top:-6px;margin-bottom:24px}
