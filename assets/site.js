@@ -48,7 +48,7 @@
     const key = `releases:${repo}`;
     try {
       const hit = JSON.parse(sessionStorage.getItem(key) || 'null');
-      if (hit && Date.now() - hit.at < 3600e3) return hit.list;
+      if (hit && Date.now() - hit.at < 600e3) return hit.list;
     } catch { /* no storage: fetch instead */ }
     const res = await fetch(`https://api.github.com/repos/pmgower/${repo}/releases?per_page=6`,
       { headers: { Accept: 'application/vnd.github+json' } });
